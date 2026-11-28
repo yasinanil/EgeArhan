@@ -2,7 +2,7 @@ package topics;
 
 public class C01_HelloWorld {
 
-    public static void main(String[] args){
+    public static void main(String[] args) {
 
         //This is a single line comment
 
@@ -52,6 +52,11 @@ public class C01_HelloWorld {
         System.out.println("I \"love\" \\Java\\");
         System.out.println("Hello\nWorld\t!");
 
+        //The Concatenation Operator: To mix text and numbers in one output statement, use + between them — but here, it doesn't mean "add."
+        System.out.println("My Age: "    + 20);
+        System.out.println("My Age: " + 20 + 5);
+        System.out.println("My Age: " + (20 + 5));
+        System.out.println(10 + 3 + " My Age: ");
 
 
     }
