@@ -37,8 +37,27 @@ public class C03_ArithmeticOperations {
         System.out.println(p);
 
         //Shortcut operators:
+        int num = 6;
 
+        num += 4;//num = num + 4;
+        num += 2;
+        num -= 7;
+        num *= 3;
+        num /= 5;
+        num %= 2;
 
+        num++;//num +=1; //num = num + 1;
+        num++;
+        num--;
+        System.out.println("num = " + num);
+
+        //Pre/Post-Increment/Decrement:
+        int n = 4;
+        System.out.println(n++);//post increment/decrement: First do action, then increse/decrease
+        //pre increment/decrement: First increse/decrease then do action
+        System.out.println("n = " + n);//5
+        System.out.println(++n + 4 + --n + n++);
+        System.out.println("n = " + n);//6
 
     }
 
