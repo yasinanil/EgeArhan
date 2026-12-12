@@ -6,7 +6,10 @@ public class Dummy {
 
     public static void main(String[] args) {
 
-        System.out.println(sqrt(25));
+        String word = "pancake";
+        String s = word.substring(2);
+        System.out.println(s);
+        System.out.println(word);
 
     }
 }
